@@ -160,6 +160,9 @@
 | 2026-06 | [v2026.06](https://github.com/mykhailoklimnyk/ua-vehicle-registry-data/releases/tag/v2026.06) | [CSV](https://m1.automoto.ua/opendata-hub/mvs_opendata/csv/monthly/2026/06/data.csv) | [Parquet](https://m1.automoto.ua/opendata-hub/mvs_opendata/parquet/monthly/2026/06/data.parquet) | [DQ](https://m1.automoto.ua/opendata-hub/mvs_opendata/dq/monthly/2026/06/report.md) |
 | 2026-07 | [v2026.07](https://github.com/mykhailoklimnyk/ua-vehicle-registry-data/releases/tag/v2026.07) | [CSV](https://m1.automoto.ua/opendata-hub/mvs_opendata/csv/monthly/2026/07/data.csv) | [Parquet](https://m1.automoto.ua/opendata-hub/mvs_opendata/parquet/monthly/2026/07/data.parquet) | [DQ](https://m1.automoto.ua/opendata-hub/mvs_opendata/dq/monthly/2026/07/report.md) |
 | 2026-08 | [v2026.08](https://github.com/mykhailoklimnyk/ua-vehicle-registry-data/releases/tag/v2026.08) | [CSV](https://m1.automoto.ua/opendata-hub/mvs_opendata/csv/monthly/2026/08/data.csv) | [Parquet](https://m1.automoto.ua/opendata-hub/mvs_opendata/parquet/monthly/2026/08/data.parquet) | [DQ](https://m1.automoto.ua/opendata-hub/mvs_opendata/dq/monthly/2026/08/report.md) |
+| 2026-09 | [v2026.09](https://github.com/mykhailoklimnyk/ua-vehicle-registry-data/releases/tag/v2026.09) | [CSV](https://m1.automoto.ua/opendata-hub/mvs_opendata/csv/monthly/2026/09/data.csv) | [Parquet](https://m1.automoto.ua/opendata-hub/mvs_opendata/parquet/monthly/2026/09/data.parquet) | [DQ](https://m1.automoto.ua/opendata-hub/mvs_opendata/dq/monthly/2026/09/report.md) |
+| 2026-10 | [v2026.10](https://github.com/mykhailoklimnyk/ua-vehicle-registry-data/releases/tag/v2026.10) | [CSV](https://m1.automoto.ua/opendata-hub/mvs_opendata/csv/monthly/2026/10/data.csv) | [Parquet](https://m1.automoto.ua/opendata-hub/mvs_opendata/parquet/monthly/2026/10/data.parquet) | [DQ](https://m1.automoto.ua/opendata-hub/mvs_opendata/dq/monthly/2026/10/report.md) |
+| 2026-11 | [v2026.11](https://github.com/mykhailoklimnyk/ua-vehicle-registry-data/releases/tag/v2026.11) | [CSV](https://m1.automoto.ua/opendata-hub/mvs_opendata/csv/monthly/2026/11/data.csv) | [Parquet](https://m1.automoto.ua/opendata-hub/mvs_opendata/parquet/monthly/2026/11/data.parquet) | [DQ](https://m1.automoto.ua/opendata-hub/mvs_opendata/dq/monthly/2026/11/report.md) |
 
 </details>
 
@@ -410,12 +413,20 @@
 
 </details>
 
+<details><summary>0</summary>
+
+| Month | Release | CSV | Parquet | DQ Report |
+|-------|---------|-----|---------|-----------|
+| 0-2 | [v0.2.0](https://github.com/mykhailoklimnyk/ua-vehicle-registry-data/releases/tag/v0.2.0) | [CSV](https://m1.automoto.ua/opendata-hub/mvs_opendata/csv/monthly/0/2/data.csv) | [Parquet](https://m1.automoto.ua/opendata-hub/mvs_opendata/parquet/monthly/0/2/data.parquet) | [DQ](https://m1.automoto.ua/opendata-hub/mvs_opendata/dq/monthly/0/2/report.md) |
+
+</details>
+
 
 ### MinIO (Mirror)
 
 All files are also available at: [https://m1.automoto.ua/opendata-hub/mvs_opendata](https://m1.automoto.ua/opendata-hub/mvs_opendata)
 
-*Last updated: 2026-09-16 13:52 UTC*
+*Last updated: 2026-12-16 16:55 UTC*
 <!-- DOWNLOADS:END -->
 
 ## Звіти Data Quality
@@ -453,6 +464,9 @@ All files are also available at: [https://m1.automoto.ua/opendata-hub/mvs_openda
 | 2026-06 | [report_2026_06.md](dq/monthly/2026/report_2026_06.md) |
 | 2026-07 | [report_2026_07.md](dq/monthly/2026/report_2026_07.md) |
 | 2026-08 | [report_2026_08.md](dq/monthly/2026/report_2026_08.md) |
+| 2026-09 | [report_2026_09.md](dq/monthly/2026/report_2026_09.md) |
+| 2026-10 | [report_2026_10.md](dq/monthly/2026/report_2026_10.md) |
+| 2026-11 | [report_2026_11.md](dq/monthly/2026/report_2026_11.md) |
 
 </details>
 
@@ -703,7 +717,15 @@ All files are also available at: [https://m1.automoto.ua/opendata-hub/mvs_openda
 
 </details>
 
-*Last updated: 2026-09-16 13:52 UTC*
+<details><summary>0</summary>
+
+| Month | DQ Report |
+|-------|-----------|
+| 0-2 | [report_0_2.md](dq/monthly/0/report_0_2.md) |
+
+</details>
+
+*Last updated: 2026-12-16 16:55 UTC*
 <!-- DQ_REPORTS:END -->
 
 ## Структура репозиторію
